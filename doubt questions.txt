@@ -1,0 +1,19 @@
+doubt questions in stream:-
+15. Character frequency in string
+
+Input:
+"banana"
+
+Expected Output:
+{b=1, a=3, n=2}
+
+18. Group employees by department
+
+Input:
+
+(Amit, HR)
+
+(Rohit, IT)
+
+(John, IT)
+
